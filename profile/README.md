@@ -1,49 +1,46 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/VortXTV/VortX/main/docs/brand/social-preview.png" width="640" alt="VortX">
+  <a href="https://github.com/VortXTV/VortX"><img src="https://raw.githubusercontent.com/VortXTV/.github/main/profile/vortx.svg" width="100%" alt="VortX"></a>
 </p>
 
 <p align="center">
-  <strong>Everything. VortXed.</strong><br>
-  The native streaming client for Apple devices. Video, Audio, and Live TV, on every screen.
+  <strong>One library for your TV, phone, tablet and Mac.</strong><br>
+  Play from your own add-ons and media servers. Pick up on another screen or watch together.
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2"><img src="https://img.shields.io/badge/Download-Beta%202-d66a0b?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=28212e" alt="Download VortX Beta 2"></a>
+  <a href="https://vortx.tv/docs/"><img src="https://img.shields.io/badge/VortX-Guide-007e83?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white&amp;labelColor=182c39" alt="Search the VortX guide"></a>
+  <a href="https://discord.gg/p4cyzFYfNm"><img src="https://img.shields.io/badge/Join-Discord-5865f2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=282549" alt="Join VortX on Discord"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/VortXTV/VortX/releases"><img src="https://img.shields.io/github/downloads/VortXTV/VortX/total?label=Downloads&amp;style=flat-square&amp;labelColor=262433&amp;color=ee862c" alt="GitHub downloads"></a>
+  <a href="https://github.com/VortXTV/VortX/stargazers"><img src="https://img.shields.io/github/stars/VortXTV/VortX?label=Stars&amp;style=flat-square&amp;labelColor=262433&amp;color=d6a337" alt="GitHub stars"></a>
+  <a href="https://github.com/VortXTV/VortX/forks"><img src="https://img.shields.io/github/forks/VortXTV/VortX?label=Forks&amp;style=flat-square&amp;labelColor=262433&amp;color=168070" alt="GitHub forks"></a>
+  <a href="https://github.com/VortXTV/VortX/graphs/contributors"><img src="https://img.shields.io/github/contributors/VortXTV/VortX?label=Contributors&amp;style=flat-square&amp;labelColor=262433&amp;color=4479c7" alt="GitHub contributors"></a>
+</p>
 
-**VortX** (formerly StremioX) is a fully native streaming client for **Apple TV, iPhone, iPad, and Mac**, built on [stremio-core](https://github.com/Stremio/stremio-core) (the same Rust engine the official apps use) and a real **libmpv** player, with no web wrapper. It picks up where Stremio's Apple apps stalled and carries them forward. More platforms (Android, Windows, Linux) are on the way on the same shared engine.
+## Get VortX
 
-### Apps
+[**0.5.8 Beta 2 · Build 306**](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2) brings [Watch Party](https://vortx.tv/docs/watch-party), [custom source badges](https://vortx.tv/docs/source-badges) and [smarter episode selection](https://vortx.tv/docs/next-episode). Prefer the stable channel? [Download 0.5.7](https://github.com/VortXTV/VortX/releases/tag/v0.5.7).
 
-| App | Platforms | Status |
-|---|---|---|
-| **[VortX](https://github.com/VortXTV/VortX)** | Apple TV · iPhone · iPad · Mac | **Shipping** · [latest release](https://github.com/VortXTV/VortX/releases/latest) |
-| Android | phone + TV | In development (in [VortX](https://github.com/VortXTV/VortX), `android/`) |
-| Desktop | Windows · Linux · Mac | In development (in [VortX](https://github.com/VortXTV/VortX), `desktop/`) |
+| Screen | Start here |
+| :--- | :--- |
+| **Apple TV** | [Choose Full or Lite](https://vortx.tv/docs/apple-tv) · [Check Top Shelf](https://vortx.tv/docs/top-shelf) |
+| **iPhone & iPad** | [Install the IPA](https://vortx.tv/docs/iphone-ipad) · [AltStore source](https://vortx.tv/altstore.json) |
+| **Mac** | [Install on Apple silicon](https://vortx.tv/docs/mac) |
+| **Android TV, phones & tablets** | [Choose your APK](https://vortx.tv/docs/android) · [Full APK shortcut](https://dl.vortx.tv) · Technical preview |
+| **Web** | [Open the player](https://web.vortx.tv) · [What plays in a browser](https://vortx.tv/docs/web) |
 
-Everything lives in the one **VortX** repo today (the Apple apps are shipping; the others are maturing on the same shared engine). As VortX grows, each platform gets its own repo here in the org.
+## Join the community
 
-### What you get
-- Native SwiftUI on every Apple screen, no web wrapper.
-- The same open-source Rust engine (stremio-core) the official apps run on.
-- A real libmpv player: HDR and Dolby Vision tonemapping, full audio, subtitle, and quality control.
-- You bring your own account, add-ons, and sources. VortX hosts no content and bundles none.
+[**Join Discord**](https://discord.gg/p4cyzFYfNm) for setup help, release announcements and Watch Party meetups. Try `/vix ask` with “How do I pair my phone?” for a private reply. Keep invitation links and pairing codes private.
 
-### Get it
-Download the latest sideload IPA (Apple TV / iPhone / iPad) or the Mac `.dmg` from **[Releases](https://github.com/VortXTV/VortX/releases/latest)**. Setup guides: [Apple TV, iPhone, iPad](https://github.com/VortXTV/VortX/wiki/Installing) and [Mac](https://github.com/VortXTV/VortX/wiki/Install-on-Mac).
+- **New here?** [Set up your first profile](https://vortx.tv/docs/getting-started), [connect a media server](https://vortx.tv/docs/media-servers) or [install an add-on](https://vortx.tv/docs/add-ons).
+- **Something broke?** [Troubleshoot](https://vortx.tv/docs/troubleshooting), then [report a bug](https://github.com/VortXTV/VortX/issues) with your device, build and steps to reproduce.
+- **Have an idea?** [Start a discussion](https://github.com/VortXTV/VortX/discussions) or share it on [r/Vortx](https://www.reddit.com/r/Vortx/).
 
-### Roadmap
+## Build with us
 
-- **Now:** native Apple apps on stremio-core and libmpv, shipping with in-place updates.
-- **Next (0.4):** native debrid, a richer Home, in-app add-on install, a Dolby Vision playback path, and the Android and desktop builds maturing.
-- **Later (toward 1.0):** VortX's own engine, streaming server, ranking, and metadata, plus more platforms.
+[Explore the app](https://github.com/VortXTV/VortX) · [Read the wiki](https://github.com/VortXTV/VortX/wiki) · [Contribute](https://github.com/VortXTV/VortX/blob/main/CONTRIBUTING.md) · [Request a Contributor Engine kit](https://github.com/orgs/VortXTV/discussions/335)
 
-Full plan in the [roadmap](https://github.com/VortXTV/VortX/blob/main/ROADMAP.md); shipped changes in the [changelog](https://github.com/VortXTV/VortX/blob/main/CHANGELOG.md).
-
-### Community
-- Bugs and feature requests: [Issues](https://github.com/VortXTV/VortX/issues)
-- Ideas and questions: [Discussions](https://github.com/VortXTV/VortX/discussions)
-- Website, Discord, and subreddit: coming soon.
-
-### Built with
-Swift · SwiftUI · stremio-core (Rust) · libmpv via MPVKit · nodejs-mobile
-
-<sub>An independent, open-source community project (GPL-3.0). Not affiliated with or endorsed by Stremio, Apple, or Anthropic. All names and trademarks belong to their owners. See each repository's Legal and DMCA notice and License.</sub>
+VortX plays media you supply. You bring your own sources and subscriptions. The [app licence](https://github.com/VortXTV/VortX/blob/main/LICENSE), [compiled engine terms](https://github.com/VortXTV/VortX/blob/v0.5.8-beta.2/ENGINE-BINARY-LICENSE.md) and [trademark policy](https://github.com/VortXTV/VortX/blob/main/TRADEMARK.md) cover different parts of the project.
