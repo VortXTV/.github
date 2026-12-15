@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 306" width="1280" height="306" role="img" aria-label="VortX">
+  <title>VortX</title>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="306" rx="24"/></clipPath>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#121531"/><stop offset=".38" stop-color="#493968"/>
+      <stop offset=".57" stop-color="#b85a73"/><stop offset=".76" stop-color="#ff9861"/><stop offset="1" stop-color="#1a1633"/>
+    </linearGradient>
+    <radialGradient id="sunrise">
+      <stop stop-color="#fff7ba"/><stop offset=".34" stop-color="#ffb45e" stop-opacity=".98"/>
+      <stop offset=".68" stop-color="#ff8457" stop-opacity=".43"/><stop offset="1" stop-color="#ff4e60" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shadow">
+      <stop stop-color="#0b0b16"/><stop offset=".25" stop-color="#11101d" stop-opacity=".97"/>
+      <stop offset=".56" stop-color="#111021" stop-opacity=".68"/><stop offset=".75" stop-color="#14122c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lake">
+      <stop stop-color="#111328"/><stop offset=".57" stop-color="#78446a"/><stop offset=".762" stop-color="#ffab6b"/>
+      <stop offset=".822" stop-color="#ef7b69"/><stop offset="1" stop-color="#383860"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x2="0" y2="1">
+      <stop stop-color="#ffb328"/><stop offset=".58" stop-color="#e88005"/><stop offset="1" stop-color="#a84709"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#dusk)" d="M0 0H1280V306H0z"/>
+    <ellipse fill="url(#sunrise)" cx="978" cy="178" rx="342" ry="225"/>
+    <g fill="#ffedd7">
+      <circle cx="777" cy="50" r="1.8"/><circle cx="903" cy="25" r="1"/><circle cx="1071" cy="49" r="1.4"/>
+      <circle cx="1221" cy="28" r="1.7"/><circle cx="854" cy="88" r="1.1"/><circle cx="627" cy="30" r="1.4"/>
+      <path d="m1145 39 1.5 6.5 6.5 1.5-6.5 1.5-1.5 6.5-1.5-6.5-6.5-1.5 6.5-1.5z"/>
+    </g>
+    <circle cx="978" cy="167" r="72" fill="#fff3be"/>
+    <g fill="#fff2ca" opacity=".64">
+      <path d="M764 127h177l-46 4h-72zM1010 153h146l-71 4h-31zM890 83h118l-38 2h-69z"/>
+    </g>
+    <path fill="#bb5260" d="m530 150 200-37 73 23 35-9 83 42 24-4 54 23 84-40 21 4 69-48 107-8v157H530z"/>
+    <path fill="#663861" d="m540 160 158-52 53 30 20-3 53 33 20-4 81 34 50 13 68-37 20 5 78-47 46-14 93-64v187H540z"/>
+    <path fill="#352c52" d="m628 151 74-4 45 16 38-7 56 32 41 4 60 27 67-8 98-39 32-21 25-3 59-49 57-21v157H628z"/>
+    <path fill="url(#lake)" d="M0 220h1280v86H0z"/>
+    <path fill="#ffe5a7" d="M898 221h162l-101 4zM916 229h118l-36 3h-54zM958 236h88l-56 3zM910 242h100l-39 4zM966 250h63l-52 3zM947 258h49l-12 2zM963 266h47l-23 2z"/>
+    <path fill="#191b37" d="m0 100 542-54 63 23 102 70 28 4 42 32 70 31 61 13-90 6 68 8-51 18 88 23 94 32H0z"/>
+    <path fill="#19182f" d="m1280 109-61 31-22 1-45 44-79 31 113 5-143 20 93 5-100 20-51 40h295z"/>
+    <path fill="#0b0c19" d="m1280 180-35 19-37 33-90 24 71-4-147 54h238zM0 306V174l551-71 75 48 86 78 67 26 35 8 80 43z"/>
+    <path fill="url(#shadow)" d="M0 0h1280v306H0z"/>
+    <g stroke-width="33" stroke-linecap="round" fill="none">
+      <path d="M92 84c52 38 73 100 125 138" stroke="url(#ribbon)"/>
+      <path d="M217 84c-52 38-73 100-125 138" stroke="#ffa813"/>
+    </g>
+    <circle cx="155" cy="153" r="11" fill="#fff6e1"/>
+    <text x="274" y="205" fill="#fff7e5" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="151" font-weight="700" letter-spacing="-6">Vort<tspan fill="#ffa813">X</tspan></text>
+  </g>
+</svg>
