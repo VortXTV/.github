@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2"><img src="https://img.shields.io/badge/Download-Beta%202-d66a0b?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=28212e" alt="Download VortX Beta 2"></a>
+  <a href="https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3"><img src="https://img.shields.io/badge/Download-Beta%203-d66a0b?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=28212e" alt="Download VortX Beta 3"></a>
   <a href="https://vortx.tv/docs/"><img src="https://img.shields.io/badge/VortX-Guide-007e83?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white&amp;labelColor=182c39" alt="Search the VortX guide"></a>
   <a href="https://discord.gg/p4cyzFYfNm"><img src="https://img.shields.io/badge/Join-Discord-5865f2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=282549" alt="Join VortX on Discord"></a>
 </p>
@@ -21,7 +21,9 @@
 
 ## Get VortX
 
-[**0.5.8 Beta 2 · Build 306**](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2) brings [Watch Party](https://vortx.tv/docs/watch-party), [custom source badges](https://vortx.tv/docs/source-badges) and [smarter episode selection](https://vortx.tv/docs/next-episode). Prefer the stable channel? [Download 0.5.7](https://github.com/VortXTV/VortX/releases/tag/v0.5.7).
+[**0.5.8 Beta 3 · Build 307**](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3) can [prepare the next episode](https://vortx.tv/docs/next-episode/) with six minutes left and fixes a crash when playback starts on Apple TV. [See what changed](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3#new) · [Known issues on Discord](https://discord.com/channels/1349583288917950494/1582443026368827573)
+
+Prefer the stable channel? [Download 0.5.7](https://github.com/VortXTV/VortX/releases/tag/v0.5.7).
 
 | Screen | Start here |
 | :--- | :--- |
@@ -43,4 +45,4 @@
 
 [Explore the app](https://github.com/VortXTV/VortX) · [Read the wiki](https://github.com/VortXTV/VortX/wiki) · [Contribute](https://github.com/VortXTV/VortX/blob/main/CONTRIBUTING.md) · [Request a Contributor Engine kit](https://github.com/orgs/VortXTV/discussions/335)
 
-VortX plays media you supply. You bring your own sources and subscriptions. The [app licence](https://github.com/VortXTV/VortX/blob/main/LICENSE), [compiled engine terms](https://github.com/VortXTV/VortX/blob/v0.5.8-beta.2/ENGINE-BINARY-LICENSE.md) and [trademark policy](https://github.com/VortXTV/VortX/blob/main/TRADEMARK.md) cover different parts of the project.
+VortX plays media you supply. You bring your own sources and subscriptions. The [app licence](https://github.com/VortXTV/VortX/blob/main/LICENSE), [compiled engine terms](https://github.com/VortXTV/VortX/blob/v0.5.8-beta.3/ENGINE-BINARY-LICENSE.md) and [trademark policy](https://github.com/VortXTV/VortX/blob/main/TRADEMARK.md) cover different parts of the project.
