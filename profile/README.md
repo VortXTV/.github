@@ -21,7 +21,7 @@
 
 ## Get VortX
 
-[**0.5.8 Beta 3 · Build 307**](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3) can [prepare the next episode](https://vortx.tv/docs/next-episode/) with six minutes left and fixes a crash when playback starts on Apple TV. [See what changed](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3#new) · [Known issues on Discord](https://discord.com/channels/1349583288917950494/1582443026368827573)
+[**0.5.8 Beta 3 · Build 307**](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3) can [prepare the next episode](https://vortx.tv/docs/next-episode/) with six minutes left. Skip Intro responds across the whole button, and player controls are easier to read. [See what changed](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3#new) · [Known issues on Discord](https://discord.com/channels/1349583288917950494/1582443026368827573)
 
 Prefer the stable channel? [Download 0.5.7](https://github.com/VortXTV/VortX/releases/tag/v0.5.7).
 
